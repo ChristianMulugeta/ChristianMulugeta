@@ -8,6 +8,8 @@ I build web applications with JavaScript, TypeScript and Angular. Before moving 
 
 ## Selected projects
 
+**Live demos** · [Try Poll App](https://christianmulugeta.github.io/Poll_App/) · [Play Memory](https://christianmulugeta.github.io/Memory/)
+
 | Project | What I worked on |
 | --- | --- |
 | [Join](https://github.com/ChristianMulugeta/join-3187) | Built the contact list, detail view and mobile navigation as part of a four-person team working on a Kanban board. |
