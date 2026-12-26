@@ -8,7 +8,7 @@ I build web applications with JavaScript, TypeScript and Angular. Before moving 
 
 ## Selected projects
 
-**Live demos** · [Try Poll App](https://christianmulugeta.github.io/Poll_App/) · [Play Memory](https://christianmulugeta.github.io/Memory/)
+**Live demos** · [Try Poll App](https://christianmulugeta.github.io/Poll_App/) · [Play Memory](https://christianmulugeta.github.io/Memory/) · [Play El Pollo Loco](https://christianmulugeta.github.io/El_Pollo_Loco/) · [Explore Pokédex](https://christianmulugeta.github.io/POKEDEX/)
 
 | Project | What I worked on |
 | --- | --- |
